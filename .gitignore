@@ -1,0 +1,14 @@
+*.exe
+*.msi
+*.mst
+*.dll
+*.zip
+*.log
+*.local
+.env
+.env.*
+config.json
+config.json.bak
+/dist/
+/build/
+!third_party/PresentMon-2.6.0-x64.exe

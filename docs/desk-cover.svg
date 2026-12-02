@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+<title id="title">Vantoryn Desk</title><desc id="desc">An original pixel-style illustration of desktop widgets, with a forest-green arcade frame.</desc>
+<path fill="#0b1b16" d="M0 0h960v310H0z"/>
+<path fill="none" stroke="#275344" stroke-width="2" d="M18 28h924v254H18z"/>
+<path fill="#79dbab" d="M18 28h28v4H22v24h-4zM914 28h28v28h-4V32h-24zM18 254h4v24h24v4H18zM938 254h4v28h-28v-4h24z"/>
+<path fill="#193b30" d="M60 75h92v7h8v72h-8v8H60v-8h-8V82h8z"/>
+<path fill="#9ae6b8" d="M76 96h11v12h7v12h7v12h11v-12h7v-12h7V96h11v18h-7v12h-7v12h-7v11H97v-11h-7v-12h-7v-12h-7z"/>
+<text x="181" y="116" font-size="46" fill="#edf8e9" font-weight="750" font-family="system-ui,sans-serif">Vantoryn Desk</text>
+<text x="184" y="150" font-size="15" letter-spacing="2.7" fill="#9ae6b8" font-family="monospace">DESKTOP WIDGETS FOR WINDOWS</text>
+<path d="M57 197h137v40H57zM209 197h154v40H209zM378 197h145v40H378z" fill="#193b30" stroke="#4a7d60" stroke-width="2"/>
+<g font-size="15" font-family="monospace" fill="#def1d6"><text x="74" y="222">LIVE FPS</text><text x="226" y="222">FOCUS TIMER</text><text x="395" y="222">DESK THEMES</text></g>
+<path d="M577 69h325v167H577z" fill="#152d25" stroke="#79dbab" stroke-width="3"/>
+<path d="M577 98h325M757 98v138M757 163h145" stroke="#275344" stroke-width="3"/>
+<path fill="#79dbab" d="M589 80h7v7h-7zM600 80h7v7h-7zM611 80h7v7h-7z"/>
+<path d="M599 197h136M599 175h136M599 153h136" stroke="#275344" stroke-width="2" stroke-dasharray="4 4"/>
+<path fill="none" stroke="#b9e8a6" stroke-width="4" d="M599 187h18v-19h16v9h17v-27h17v10h17v-22h17v8h17v-18h17"/>
+<text x="778" y="142" font-size="20" font-family="monospace" fill="#f5c779">FOCUS</text>
+<path fill="#b6d6bb" d="M780 183h11v11h-11zM780 202h11v11h-11zM800 186h67v5h-67zM800 205h48v5h-48z"/>
+<path fill="#f5c779" d="M544 61h4v13h-4zM539 66h14v4h-14zM917 213h3v13h-3zM912 218h13v3h-13z"/>
+</svg>

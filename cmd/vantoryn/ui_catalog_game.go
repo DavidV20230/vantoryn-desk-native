@@ -1,0 +1,70 @@
+package main
+
+// Keep the new game telemetry text independent of the shared locale catalogs.
+func init() {
+	for k, v := range gameTelemetryCatalog {
+		uiWidgetCatalog[k] = v
+	}
+}
+
+var gameTelemetryCatalog = map[string][3]string{
+	"TCP 連線 · 刷新":             {"TCP 连接 · 刷新", "TCP · Refresh", "TCP · 更新"},
+	"手動測試 TCP 握手…":            {"手动测试 TCP 握手…", "Manually test TCP handshake…", "TCP ハンドシェイクを手動測定…"},
+	"尚未辨識遊戲":                  {"尚未识别游戏", "No game detected", "ゲーム未検出"},
+	"正在查看連線":                  {"正在查看连接", "Checking…", "確認中…"},
+	"TCP 資料不可用":               {"TCP 数据不可用", "Unavailable", "TCP 情報なし"},
+	"無 TCP 連線":                {"无 TCP 连接", "No TCP", "TCP 接続なし"},
+	"TCP 可測試":                 {"TCP 可测试", "Test available", "テスト可能"},
+	"找到 %d 個 TCP 對端 · 請確認伺服器": {"找到 %d 个 TCP 对端 · 请确认服务器", "%d TCP peers · Confirm the server", "TCP 接続 %d 件 · サーバーを確認"},
+	"未找到已建立的 TCP 連線；請看遊戲內 Ping": {"未找到已建立的 TCP 连接；请看游戏内 Ping", "No established TCP; use in-game ping", "TCP 接続なし。ゲーム内 Ping を確認してください"},
+	"遊戲 CPU":                     {"游戏 CPU", "Game CPU", "ゲーム CPU"},
+	"系統 CPU %.0f%%":              {"系统 CPU %.0f%%", "System CPU %.0f%%", "システム CPU %.0f%%"},
+	"量測選項 ▾":                     {"测量选项 ▾", "Capture options ▾", "計測オプション ▾"},
+	"匯入歷史 PresentMon CSV…":       {"导入历史 PresentMon CSV…", "Import historical PresentMon CSV…", "PresentMon CSV 履歴を読み込む…"},
+	"顯示即時報告":                     {"显示实时报表", "Show live report", "リアルタイムレポートを表示"},
+	"顯示已匯入的歷史報告":                 {"显示已导入的历史报表", "Show imported history", "読み込んだ履歴を表示"},
+	"清除歷史報告":                     {"清除历史报表", "Clear historical report", "履歴レポートをクリア"},
+	"FPS 權限與量測方法":                {"FPS 权限与测量方法", "FPS permissions and capture help", "FPS の権限と計測方法"},
+	"開啟 Intel PresentMon 官方說明":   {"打开 Intel PresentMon 官方说明", "Open official Intel PresentMon guide", "Intel PresentMon の公式ガイドを開く"},
+	"選擇已獲授權的 PresentMon CSV":     {"选择已获授权的 PresentMon CSV", "Select an authorized PresentMon CSV", "正規に取得した PresentMon CSV を選択"},
+	"請選擇電腦上的 PresentMon CSV 檔案。": {"请选择电脑上的 PresentMon CSV 文件。", "Select a PresentMon CSV file on this computer.", "この PC 上の PresentMon CSV を選択してください。"},
+	"選擇錄製時的遊戲程序":                 {"选择录制时的游戏进程", "Select the recorded game process", "記録時のゲームプロセスを選択"},
+	"沒有能識別遊戲程序的近期幀。請用 PresentMon 匯出包含 ProcessID 和幀時間的 CSV。": {"没有可识别游戏进程的近期帧。请用 PresentMon 导出包含 ProcessID 和帧时间的 CSV。", "No recent frames can be attributed to a game process. Export a PresentMon CSV with ProcessID and frame timing.", "ゲームプロセスを特定できるサンプルがありません。ProcessID とフレーム時刻を含む PresentMon CSV をエクスポートしてください。"},
+	"Windows 拒絕 FPS 擷取；請開啟量測選項。":                            {"Windows 拒绝 FPS 捕获；请打开测量选项。", "Windows blocked live FPS. Open Capture options.", "Windows が FPS 計測を拒否しました。計測オプションを開いてください。"},
+	"不會覆蓋即時 FPS 或遊戲目標。":                                     {"不会覆盖实时 FPS 或游戏目标。", "Does not replace live FPS or the game target.", "リアルタイム FPS とゲーム対象は変更されません。"},
+	"這個遊戲在 CSV 中沒有足夠的有效幀。":                                  {"这个游戏在 CSV 中没有足够的有效帧。", "This game has too few valid frame samples in the CSV.", "CSV にこのゲームの有効なフレームが十分にありません。"},
+	"最近 %d 幀 · 非即時量測":                                       {"最近 %d 帧 · 非实时测量", "Latest %d frames · Not live", "直近 %d フレーム · リアルタイムではありません"},
+	"正在讀取歷史 CSV…":                                           {"正在读取历史 CSV…", "Reading historical CSV…", "CSV 履歴を読み込み中…"},
+	"歷史 FPS 報告":                                             {"历史 FPS 报表", "Historical FPS report", "FPS 履歴レポート"},
+	"資料來源：已授權的 PresentMon CSV":                              {"数据来源：已授权的 PresentMon CSV", "Source: authorized PresentMon CSV", "データ元：正規に取得した PresentMon CSV"},
+	"返回即時報告":                                                {"返回实时报表", "Back to live report", "リアルタイムレポートに戻る"},
+	"只接受套件提供的 Intel PresentMon 2.6.0，未執行未驗證的檔案。": {
+		"仅接受套件提供的 Intel PresentMon 2.6.0，未运行未经验证的文件。",
+		"Only the bundled Intel PresentMon 2.6.0 build is accepted. The unverified file was not run.",
+		"同梱版の Intel PresentMon 2.6.0 のみ利用できます。未確認のファイルは実行されませんでした。",
+	},
+	"ETW 擷取權限不足；未變更 Windows 權限。由管理員確認授權後可手動重試。": {
+		"ETW 捕获权限不足；未更改 Windows 权限。管理员确认授权后可手动重试。",
+		"ETW access denied. Windows permissions were not changed. Retry after your administrator confirms access.",
+		"ETW のキャプチャ権限がありません。Windows の権限は変更していません。管理者が許可を確認してから再試行してください。",
+	},
+	"PresentMon: %s":        {"PresentMon：%s", "PresentMon: %s", "PresentMon: %s"},
+	"FPS 未提供 · %s":          {"FPS 暂不可用 · %s", "FPS unavailable · %s", "FPS を取得できません · %s"},
+	"遊戲連線":                  {"游戏连接", "Game connection", "ゲーム接続"},
+	"TCP 測試 ▾":              {"TCP 测试 ▾", "TCP Test ▾", "TCP テスト ▾"},
+	"VRR 未驗證":               {"VRR 未验证", "VRR unverified", "VRR 未確認"},
+	"VRR 作用中":               {"VRR 生效中", "VRR active", "VRR 動作中"},
+	"VRR 已請求，未確認生效":         {"已请求 VRR，未确认生效", "VRR requested, not confirmed active", "VRR 要求済み、動作未確認"},
+	"VRR 支援，未回報生效":          {"支持 VRR，未报告生效", "VRR supported, not reported active", "VRR 対応、動作報告なし"},
+	"正在單次測試 TCP 握手":         {"正在进行单次 TCP 握手测试", "Testing TCP handshake once", "TCP ハンドシェイクを 1 回測定中"},
+	"TCP 握手失敗；未提供延遲":        {"TCP 握手失败；未测得延迟", "TCP handshake failed; no latency reading", "TCP ハンドシェイクに失敗しました。遅延は未測定です"},
+	"TCP 握手 %s（非遊戲內 Ping）":  {"TCP 握手 %s（不是游戏内 Ping）", "TCP handshake %s (not in-game ping)", "TCP ハンドシェイク %s（ゲーム内 Ping ではありません）"},
+	"TCP 未量測（點主面板的 TCP 測試）": {"TCP 未测量（点击主面板的 TCP 测试）", "TCP not measured (use TCP Test on the main panel)", "TCP 未測定（メイン画面の TCP テストを使用）"},
+	"請先啟動遊戲、連上伺服器，再選擇遊戲目標。":                      {"请先启动游戏并连接服务器，再选择游戏目标。", "Start the game, connect to its server, then select the game as your target.", "ゲームを起動してサーバーに接続してから、対象のゲームを選んでください。"},
+	"Windows 未提供這個遊戲的 TCP 連線資料。未量測，也不會拿外部網站代替。":  {"Windows 未提供此游戏的 TCP 连接信息。未测量，也不会用外部网站代替。", "Windows did not provide this game's TCP connection data. Nothing was measured; no public site was used instead.", "Windows がこのゲームの TCP 接続情報を提供していません。外部サイトで代用せず、未測定とします。"},
+	"目標遊戲沒有已建立的 TCP 連線。若遊戲只有 UDP，請以遊戲內 Ping 為準。": {"目标游戏没有已建立的 TCP 连接。如果游戏只使用 UDP，请以游戏内 Ping 为准。", "The selected game has no established TCP connections. For UDP-only games, use the in-game ping.", "対象ゲームに確立済みの TCP 接続がありません。UDP のみのゲームではゲーム内 Ping を確認してください。"},
+	"遊戲的 TCP 連線太多，無法安全判斷伺服器。請以遊戲內 Ping 為準。":      {"游戏的 TCP 连接过多，无法可靠识别服务器。请以游戏内 Ping 为准。", "There are too many TCP connections to identify the game server reliably. Use the in-game ping.", "TCP 接続が多すぎてサーバーを確実に特定できません。ゲーム内 Ping を確認してください。"},
+	"請只選擇你已確認的遊戲伺服器":                             {"只选择你已确认的游戏服务器", "Only choose a game server you have verified", "確認済みのゲームサーバーのみ選択"},
+	"確認 TCP 測試": {"确认 TCP 测试", "Confirm TCP test", "TCP テストの確認"},
+	"這個 TCP 連線已經結束，沒有進行測試。": {"此 TCP 连接已结束，未进行测试。", "This TCP connection closed. No test was run.", "この TCP 接続はすでに終了しているため、測定しませんでした。"},
+}

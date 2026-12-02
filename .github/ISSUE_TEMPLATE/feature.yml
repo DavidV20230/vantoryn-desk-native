@@ -1,0 +1,9 @@
+name: Widget suggestion
+description: 建議功能或改進現有工具
+body:
+  - type: textarea
+    attributes:
+      label: 哪個工具、哪種使用情境？
+      description: 請說明目前哪個步驟最麻煩，以及希望如何使用。
+    validations:
+      required: true

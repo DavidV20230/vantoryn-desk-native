@@ -1,0 +1,16 @@
+name: Bug report
+description: 回報桌面小工具、安裝或翻譯問題
+labels: ["bug"]
+body:
+  - type: input
+    attributes:
+      label: Windows 與 Vantoryn Desk 版本
+      placeholder: Windows 11 x64 / v9
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 發生什麼事？
+      description: 請寫重現步驟、預期與實際結果。截圖請遮住帳號及個人資料。
+    validations:
+      required: true
