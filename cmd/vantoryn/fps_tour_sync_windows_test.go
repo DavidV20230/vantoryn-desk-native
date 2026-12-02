@@ -5,11 +5,10 @@ package main
 import (
 	"os"
 	"path/filepath"
-	"strings"
 	"testing"
 )
 
-func TestTourSyncFPSAssetsStageInsideInstalledProgram(t *testing.T) {
+func TestSourceEditionDoesNotStageAbsentFPSInstaller(t *testing.T) {
 	root := t.TempDir()
 	program := filepath.Join(root, "Program")
 	if err := os.Mkdir(program, 0700); err != nil {
@@ -26,23 +25,13 @@ func TestTourSyncFPSAssetsStageInsideInstalledProgram(t *testing.T) {
 	if err != nil || dir != filepath.Join(program, "FPS-Runtime") {
 		t.Fatal(dir, err)
 	}
-	path, cleanup, err := stageFPSInstaller(dir)
-	if err != nil {
-		t.Fatal(err)
+	if _, cleanup, err := stageFPSInstaller(dir); err == nil {
+		cleanup()
+		t.Fatal("source edition unexpectedly staged an installer")
 	}
-	defer cleanup()
-	mst := filepath.Join(filepath.Dir(path), fpsMSTName)
-	if f, err := os.OpenFile(mst, os.O_WRONLY, 0600); err == nil {
-		f.Close()
-		t.Fatal("staged MST not locked")
-	}
-	args, err := fpsInstallerArgs(path)
-	if err != nil || !strings.Contains(args, mst) || !strings.Contains(args, "TRANSFORMSSECURE=1") {
-		t.Fatal(args, err)
-	}
-	cleanup()
-	if _, err := os.Stat(filepath.Dir(path)); !os.IsNotExist(err) {
-		t.Fatal("staging not cleaned", err)
+	entries, err := os.ReadDir(dir)
+	if err != nil || len(entries) != 0 {
+		t.Fatal("missing installer must leave no staged files", err)
 	}
 	rememberFPSOwner(exe)
 	got, e := os.ReadFile(filepath.Join(root, fpsOwnerMarker))
