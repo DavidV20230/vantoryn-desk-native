@@ -8,7 +8,7 @@
 
 Keep an FPS graph handy when you play, open a timer when you need to focus, and leave the weather where you can glance at it. **Pick the widgets you need today and give them a look you want to keep.**
 
-[Widgets](#02--see-the-widgets-at-work) · [Themes](#03--14-desktop-themes) · [Mimi](#04--ask-mimi-where-to-start) · [Install & help](#05--download-install-and-get-help)
+[Widgets](#user-content-02--see-the-widgets-at-work) · [Themes](#user-content-03--14-desktop-themes) · [Mimi](#user-content-04--ask-mimi-where-to-start) · [Install & help](#user-content-05--download-install-and-get-help)
 
 ## 01 / Pick your widgets
 
