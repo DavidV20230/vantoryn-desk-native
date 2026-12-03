@@ -156,6 +156,7 @@ type Application struct {
 	pmFPS                                                    fpsSnapshot
 	pmLastTry                                                time.Time
 	pmLastTryPID                                             uint32
+	pmRetry                                                  fpsServiceRetry
 	gameReportOpen                                           bool
 	gameOptionsOpen                                          bool
 	gameFPSHistory                                           gamingFPSHistory

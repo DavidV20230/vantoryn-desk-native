@@ -960,7 +960,7 @@ func (a *Application) drawSystem(p *Canvas) {
 	}
 }
 func (a *Application) gameFPSPending() bool {
-	if a.gameTargetPID == 0 || a.liveGameFPS() {
+	if a.gameTargetPID == 0 || a.liveGameFPS() || a.fpsServiceUnavailable() {
 		return false
 	}
 	age := time.Since(a.gameTargetSince)
@@ -976,6 +976,9 @@ func (a *Application) gameLiteFPSValue() string {
 	}
 	if a.gameFPSPending() {
 		return uiPick("擷取中", "捕获中", "Reading", "取得中")
+	}
+	if a.fpsServiceUnavailable() {
+		return uiPick("擷取失敗", "捕获失败", "Unavailable", "取得不可")
 	}
 	return uiPick("無資料", "无数据", "No data", "データなし")
 }

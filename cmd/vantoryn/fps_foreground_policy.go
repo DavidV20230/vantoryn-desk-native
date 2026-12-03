@@ -120,3 +120,14 @@ func uniquelyOwnedFPSChild(root uint32, children []uint32) uint32 {
 	}
 	return root
 }
+
+func fpsKnownRendererFallback(pid uint32, lookup func(uint32) string) string {
+	if pid == 0 || lookup == nil {
+		return ""
+	}
+	exe := lookup(pid)
+	if renderProcessGameTitle(exe) == "" {
+		return ""
+	}
+	return exe
+}

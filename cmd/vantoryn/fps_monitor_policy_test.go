@@ -73,3 +73,17 @@ func TestFPSMonitorSettlesAcquisitionAndDropout(t *testing.T) {
 		t.Fatal("display move retained prior display selection or timer")
 	}
 }
+
+func TestFPSKnownRendererFallbackDoesNotReuseOldPID(t *testing.T) {
+	names := map[uint32]string{101: "r5apex_dx12.exe", 202: "EADesktop.exe", 303: "r5apex.exe"}
+	lookup := func(pid uint32) string { return names[pid] }
+	for pid, want := range map[uint32]string{0: "", 101: "r5apex_dx12.exe", 202: "", 303: "r5apex.exe", 404: ""} {
+		if got := fpsKnownRendererFallback(pid, lookup); got != want {
+			t.Fatalf("PID %d: got %q, want %q", pid, got, want)
+		}
+	}
+	delete(names, 101)
+	if got := fpsKnownRendererFallback(101, lookup); got != "" {
+		t.Fatalf("stale PID returned %q", got)
+	}
+}

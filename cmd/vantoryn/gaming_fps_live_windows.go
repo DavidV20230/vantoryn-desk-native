@@ -110,6 +110,8 @@ func (a *Application) gamingFPSStatus() string {
 	switch {
 	case a.gameTargetPID == 0 || !a.fpsTargetInCurrentScope():
 		return uiPick("等待本螢幕程式", "等待此屏幕上的程序", "Waiting for an app on this display", "この画面のアプリを待機中")
+	case a.fpsServiceUnavailable():
+		return uiPick("FPS 擷取暫時失敗，將自動重試", "FPS 捕获暂时失败，将自动重试", "FPS capture unavailable; retrying", "FPS を取得できません。再試行します")
 	case a.gameFPSPending():
 		return uiPick("正在擷取 FPS", "正在捕获 FPS", "Reading FPS", "FPS を取得中")
 	default:

@@ -108,7 +108,7 @@ func normalizeFPSWindowTarget(t gameTarget) gameTarget {
 	t.PID = chromiumFPSPID(t)
 	return t
 }
-func fpsMonitorWindowTarget(hwnd, monitor uintptr, self uint32) (gameTarget, bool) {
+func fpsMonitorWindowTarget(hwnd, monitor uintptr, self uint32, knownRenderer func(uint32) string) (gameTarget, bool) {
 	pid := fpsWindowPID(hwnd)
 	if pid == 0 || pid == self || monitor == 0 || fpsWindowMonitor(hwnd) != monitor || !desktopLayerActive(hwnd) {
 		return gameTarget{}, false
@@ -117,6 +117,8 @@ func fpsMonitorWindowTarget(hwnd, monitor uintptr, self uint32) (gameTarget, boo
 	exe := ""
 	if path != "" {
 		exe = filepath.Base(path)
+	} else {
+		exe = fpsKnownRendererFallback(pid, knownRenderer)
 	}
 	title := windowText(hwnd)
 	r := getRect(hwnd)
@@ -144,6 +146,18 @@ func fpsTargetOnMonitor(monitor uintptr) gameTarget {
 	top, _, _ := desktopLayerTop.Call(0)
 	h := top
 	seen := make(map[uintptr]bool, 32)
+	// Build at most one same-session snapshot per monitor scan, only if
+	// a visible window cannot be identified by its process image path.
+	var known map[uint32]string
+	knownRenderer := func(pid uint32) string {
+		if known == nil {
+			known = make(map[uint32]string)
+			for _, renderer := range knownGameRenderProcesses() {
+				known[renderer.PID] = renderer.Exe
+			}
+		}
+		return known[pid]
+	}
 	target, _ := pickFPSMonitorWindow(foreground, func() uintptr {
 		if h == 0 || seen[h] || len(seen) >= 512 {
 			return 0
@@ -153,7 +167,7 @@ func fpsTargetOnMonitor(monitor uintptr) gameTarget {
 		h, _, _ = getWindow.Call(h, 2) // GW_HWNDNEXT
 		return current
 	}, func(hwnd uintptr) (gameTarget, bool) {
-		return fpsMonitorWindowTarget(hwnd, monitor, windowTargetSelf)
+		return fpsMonitorWindowTarget(hwnd, monitor, windowTargetSelf, knownRenderer)
 	})
 	return target
 }

@@ -41,6 +41,7 @@ type pmServiceWorker struct {
 	cancel            context.CancelFunc
 	events            chan pmServiceResult
 	done              chan struct{}
+	result            error // written before done is closed; consume only after done
 	resume            chan uint64
 	epoch             uint64
 	pendingFrame      uint64
@@ -400,8 +401,10 @@ func (a *Application) stepPMService() {
 	if pid == a.gameCaptureManualStopPID || (pid != 0 && !a.store.GameFPSFollowsDisplay() && !a.gameTargetAvailable()) {
 		pid = 0
 	}
+	now := time.Now()
 	if s := a.pmFPSWorker; s != nil {
-		if s.hwnd != hwnd || s.pid != pid || s.generation != a.fpsGeneration {
+		current := s.hwnd == hwnd && s.pid == pid && s.generation == a.fpsGeneration && pid != 0
+		if !current {
 			a.pmFPS = fpsSnapshot{}
 			if s.cancel != nil {
 				s.cancel()
@@ -409,6 +412,9 @@ func (a *Application) stepPMService() {
 		}
 		select {
 		case <-s.done:
+			if current && s.result != nil && s.result != context.Canceled {
+				a.pmRetry.fail(pid, s.generation, now)
+			}
 			a.pmFPSWorker = nil
 			a.pmFPS = fpsSnapshot{}
 		default:
@@ -416,9 +422,11 @@ func (a *Application) stepPMService() {
 		if a.pmFPSWorker != nil {
 			select {
 			case v := <-s.events:
-				if s.hwnd == hwnd && s.pid == pid && s.generation == a.fpsGeneration {
-					now := time.Now()
+				if current {
 					a.acceptStableServiceFPS(s, v, now)
+					if validFPSAt(a.pmFPS, now, serviceFPSHold) {
+						a.pmRetry = fpsServiceRetry{}
+					}
 					a.observeGameBenchmark(s, v, now)
 				}
 			default:
@@ -426,17 +434,20 @@ func (a *Application) stepPMService() {
 			return
 		}
 	}
-	if hwnd == 0 || pid == 0 || (pid == a.pmLastTryPID && time.Since(a.pmLastTry) < 5*time.Second) {
+	if hwnd == 0 || pid == 0 {
 		return
 	}
-	a.pmLastTry, a.pmLastTryPID = time.Now(), pid
+	if !a.pmLastTry.IsZero() && a.pmRetry.wait(pid, a.fpsGeneration, now) {
+		return
+	}
+	a.pmLastTry, a.pmLastTryPID = now, pid
 	ctx, cancel := context.WithCancel(context.Background())
 	s := &pmServiceWorker{pid: pid, hwnd: hwnd, generation: a.fpsGeneration, cancel: cancel, events: make(chan pmServiceResult, 1), done: make(chan struct{}), resume: make(chan uint64, 1)}
 	a.pmFPSWorker = s
 	go func() {
 		defer close(s.done)
 		defer cancel()
-		pmonFPSWorkerWithBenchmark(ctx, pid, s.events, s.resume, &s.benchmarkSampling)
+		s.result = pmonFPSWorkerWithBenchmark(ctx, pid, s.events, s.resume, &s.benchmarkSampling)
 	}()
 }
 func (a *Application) livePMServiceFPS() fpsSnapshot {
@@ -452,6 +463,7 @@ func (a *Application) livePMServiceFPS() fpsSnapshot {
 func (a *Application) startSelectedGameFPS(hwnd uintptr) {
 	if pmRunServiceExists() {
 		a.pmLastTry = time.Time{}
+		a.pmRetry = fpsServiceRetry{}
 		a.stepPMService()
 		invalidate(hwnd)
 		return
