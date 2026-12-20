@@ -1,7 +1,7 @@
 <p align="center"><a href="https://vantoryn-desk.pages.dev/"><img src="docs/desk-cover.svg" width="960" alt="Vantoryn Desk"></a></p>
 <h1 align="center">把桌面變成自己喜歡的樣子</h1>
 <p align="center">
-  <a href="https://vantoryn-desk.pages.dev/#download"><img src="docs/nav-download-zh.svg" alt="下載 Windows x64 安裝版"></a>
+  <a href="https://vantoryn-desk.pages.dev/#download"><img src="docs/nav-download-zh.svg" alt="下載 Windows x64 免安裝版"></a>
   <a href="https://vantoryn-desk.pages.dev/#widget-showcase"><img src="docs/nav-gallery-zh.svg" alt="逛實機展示"></a>
 </p>
 <p align="center"><b>繁體中文</b> · <a href="README.en.md">English</a> · <a href="https://vantoryn-desk.pages.dev/ja/">日本語官網</a></p>
@@ -285,11 +285,11 @@
 
 ## 05 / 下載、安裝與回饋
 
-1. **下載**：到官網取得 Windows x64 安裝檔。
-2. **安裝**：選擇安裝資料夾，照安裝精靈完成；可建立桌面程式圖示。
+1. **下載**：到官網取得 Windows x64 免安裝 ZIP。
+2. **解壓縮**：把 ZIP 裡的全部檔案解壓縮到同一個資料夾，再執行 `VantorynDesk.exe`。不需安裝。
 3. **開始用**：先選兩三個常用工具。日後要增減，從控制中心回到選擇畫面即可。
 
-**想直接使用：** 到 [官網下載 Windows x64 安裝版](https://vantoryn-desk.pages.dev/#download)，不用編譯。官方 v9 安裝包目前未簽章，且和此 GitHub 開源建置並非同一個檔案。 [版本與安裝須知](https://vantoryn-desk.pages.dev/#notes)
+**想直接使用：** 到 [官網下載 Windows x64 免安裝版](https://vantoryn-desk.pages.dev/#download)，不用編譯。官方 Windows ZIP 內的執行檔未簽章；可先對照官網的 SHA-256 校驗碼。此 ZIP 與從本儲存庫自行建置的版本不同。 [版本與安裝須知](https://vantoryn-desk.pages.dev/#notes)
 
 ### 開發者：從原始碼建置
 
@@ -316,9 +316,9 @@ go test -mod=vendor ./...
 <summary><b>相容性、更新與資料來源</b></summary>
 
 - **Windows x64**：FPS 擷取取決於遊戲、Windows 權限與擷取元件。遊戲裡想看浮動視窗，可先試視窗或無邊框模式。
-- **更新**：版本說明隨官方安裝包提供。要找最新版，回官網下載區查看。
+- **更新**：要找最新版，回官網下載區查看。變更記錄見 GitHub Releases。
 - **資料**：新聞與行情來自外部來源；自訂網站沿用該網站的隱私及登入規則。回報附圖前請先確認沒有個人資料。
-- **授權**：[第三方授權](THIRD_PARTY.md)說明開源版使用的元件；官網的下載須知另說明 v9 安裝包。
+- **授權**：[第三方授權](THIRD_PARTY.md)說明開源版使用的元件；官網的下載須知另說明 Windows ZIP 的發行內容。
 
 </details>
 
