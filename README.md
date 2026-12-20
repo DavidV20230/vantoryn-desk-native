@@ -1,8 +1,8 @@
 <p align="center"><a href="https://vantoryn-desk.pages.dev/"><img src="docs/desk-cover.svg" width="960" alt="Vantoryn Desk"></a></p>
 <h1 align="center">把桌面變成自己喜歡的樣子</h1>
 <p align="center">
-  <a href="https://vantoryn-desk.pages.dev/#download"><img src="docs/nav-download-zh.svg" alt="下載 Windows x64 免安裝版"></a>
-  <a href="https://vantoryn-desk.pages.dev/#widget-showcase"><img src="docs/nav-gallery-zh.svg" alt="逛實機展示"></a>
+  <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#download"><img src="docs/nav-download-zh.svg" alt="下載 Windows x64 免安裝版"></a>
+  <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#widget-showcase"><img src="docs/nav-gallery-zh.svg" alt="逛實機展示"></a>
 </p>
 <p align="center"><b>繁體中文</b> · <a href="README.en.md">English</a> · <a href="https://vantoryn-desk.pages.dev/ja/">日本語官網</a></p>
 
@@ -12,16 +12,16 @@
 
 ## 01 / 從選單挑工具
 
-[![Vantoryn Desk 實機截圖：桌面小工具選擇畫面](https://vantoryn-desk.pages.dev/assets/hero-native-v1/widget-picker.png)](https://vantoryn-desk.pages.dev/#widget-showcase)
+[![Vantoryn Desk 實機截圖：桌面小工具選擇畫面](https://vantoryn-desk.pages.dev/assets/hero-native-v1/widget-picker.png)](https://vantoryn-desk.pages.dev/?lang=zh-TW#widget-showcase)
 
-*上圖為實際程式畫面。到官網看 [主選單操作與完整小工具展示](https://vantoryn-desk.pages.dev/#widget-showcase)。*
+*上圖為實際程式畫面。到官網看 [主選單操作與完整小工具展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#widget-showcase)。*
 
-**[播放大選單操作短片 →](https://vantoryn-desk.pages.dev/assets/desk-arcade/picker-large.mp4)** · [看安裝順序](https://vantoryn-desk.pages.dev/#download)
+**[播放大選單操作短片 →](https://vantoryn-desk.pages.dev/assets/desk-arcade/picker-large.mp4)** · [看安裝順序](https://vantoryn-desk.pages.dev/?lang=zh-TW#download)
 
 ## 02 / 實機小工具展間
 
-<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.webp" width="258" alt="遊戲效能專家"></a><br><strong>遊戲一頓，先看 FPS</strong><br>對照掉幀當下的走勢；累積足夠畫格後，再看 1% Low 和 P95 幀時間。<br><a href="https://vantoryn-desk.pages.dev/#showcase-gaming">看操作展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.webp" width="258" alt="效能工作台"></a><br><strong>資源吃緊？看看哪裡卡</strong><br>一起看 CPU、記憶體和系統碟空間，想減少背景更新再開省資源。<br><a href="https://vantoryn-desk.pages.dev/#showcase-workbench">看操作展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.webp" width="258" alt="專注計時"></a><br><strong>今天只想做好一件事</strong><br>設一輪專注和休息，讓待辦留在手邊。<br><a href="https://vantoryn-desk.pages.dev/#showcase-focus">看操作展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.webp" width="258" alt="天氣預報"></a><br><strong>出門前看會不會下雨</strong><br>輸入城市，往下看逐時趨勢和接下來五天。<br><a href="https://vantoryn-desk.pages.dev/#showcase-weather">看操作展示</a></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.webp" width="258" alt="遊戲效能專家"></a><br><strong>遊戲一頓，先看 FPS</strong><br>對照掉幀當下的走勢；累積足夠畫格後，再看 1% Low 和 P95 幀時間。<br><a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-gaming">看操作展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.webp" width="258" alt="效能工作台"></a><br><strong>資源吃緊？看看哪裡卡</strong><br>一起看 CPU、記憶體和系統碟空間，想減少背景更新再開省資源。<br><a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-workbench">看操作展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.webp" width="258" alt="專注計時"></a><br><strong>今天只想做好一件事</strong><br>設一輪專注和休息，讓待辦留在手邊。<br><a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-focus">看操作展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.png"><img src="https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.webp" width="258" alt="天氣預報"></a><br><strong>出門前看會不會下雨</strong><br>輸入城市，往下看逐時趨勢和接下來五天。<br><a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-weather">看操作展示</a></td></tr></table>
 
 **17 項展示**，每項都能看實機、操作方法和無裁切原圖。個股和市場指數是同一個股票工具的兩個畫面。網頁截圖的文字清晰度可能低於實際程式。
 
@@ -40,7 +40,7 @@
 
 **特色：** FPS 走勢、網路延遲和 GPU 用量放在同一個視窗；有足夠幀樣本時可看 1% Low 與 P95 幀時間。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-gaming)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/gaming.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-gaming)
 
 ---
 
@@ -52,7 +52,7 @@
 
 **特色：** 用量和剩餘空間都能在桌面上看，不用切去工作管理員。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v56/system.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-system)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v56/system.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-system)
 
 ---
 
@@ -64,7 +64,7 @@
 
 **特色：** 系統碟快滿時，先掃描暫存檔，再決定要不要清理。也可以在這裡調整登入時啟動、Windows 視覺動畫，或暫緩閒置睡眠 30 分鐘，不用另外開 Windows 設定。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-workbench)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v64/workbench.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-workbench)
 
 ---
 
@@ -76,7 +76,7 @@
 
 **特色：** 掃描不會刪檔；確認後才清理，亦可自行開啟每日清理。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v56/cleaner.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-cleaner)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v56/cleaner.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-cleaner)
 
 ---
 
@@ -88,7 +88,7 @@
 
 **特色：** 同一個控制中心也能一次關閉全部小工具並結束程式。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v65/dock.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-dock)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v65/dock.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-dock)
 
 </details>
 
@@ -107,7 +107,7 @@
 
 **特色：** 可調整長休間隔，選擇是否自動接續下一輪。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-focus)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/focus.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-focus)
 
 ---
 
@@ -119,7 +119,7 @@
 
 **特色：** 同時看得到進度與剩餘事項。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/todo.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-todo)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/todo.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-todo)
 
 ---
 
@@ -131,7 +131,7 @@
 
 **特色：** 可在上課、錄影或專注時暫時減少通知干擾。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/dnd.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-dnd)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/dnd.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-dnd)
 
 ---
 
@@ -143,7 +143,7 @@
 
 **特色：** 可換文字顏色、調整字級，也能一鍵插入日期。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/note.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-note)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/note.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-note)
 
 </details>
 
@@ -162,7 +162,7 @@
 
 **特色：** 同時顯示日期、目前時間和下一次提醒，可設定提醒音。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/clock.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-clock)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/clock.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-clock)
 
 ---
 
@@ -174,7 +174,7 @@
 
 **特色：** 當前氣溫、體感溫度、12 小時走勢和未來 5 天預報都在一個視窗。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-weather)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/weather.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-weather)
 
 ---
 
@@ -186,7 +186,7 @@
 
 **特色：** 節日和自訂標註直接顯示在月曆上。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/calendar.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-calendar)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/calendar.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-calendar)
 
 ---
 
@@ -198,7 +198,7 @@
 
 **特色：** 標題與來源一起顯示，適合放在桌面快速掃一眼。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/news.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-news)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/news.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-news)
 
 </details>
 
@@ -217,7 +217,7 @@
 
 **特色：** 可換觀察區間；拉窄時會重新排版，報價與自選清單不會消失。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/stocks.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-stocks)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/stocks.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-stocks)
 
 ---
 
@@ -229,7 +229,7 @@
 
 **特色：** 不用動到自選清單；指數資料可能延遲。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/market.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-market)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/market.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-market)
 
 ---
 
@@ -241,7 +241,7 @@
 
 **特色：** 使用 USD 現貨行情，顯示漲跌、買賣價、24 小時高低和成交量。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/crypto.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-crypto)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/widget-stills-native-v54/crypto.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-crypto)
 
 ---
 
@@ -253,7 +253,7 @@
 
 **特色：** 常用網頁能獨立放在桌面，不用先去瀏覽器找分頁。能否顯示仍視 WebView2 與網站限制而定。
 
-[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/owner-windows/web_add.png) · [官網展示](https://vantoryn-desk.pages.dev/#showcase-web_add)
+[看無裁切原圖](https://vantoryn-desk.pages.dev/assets/owner-windows/web_add.png) · [官網展示](https://vantoryn-desk.pages.dev/?lang=zh-TW#showcase-web_add)
 
 </details>
 
@@ -261,27 +261,27 @@
 
 背景、按鈕和點擊特效可以一起換，也能放自己的背景。下方是官網實際主題預覽，點圖片或「播放循環」就能看動態。
 
-<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pixel.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/pixel-poster.webp" width="350" alt="像素電玩風｜掌機冒險"></a><br><strong>像素電玩風｜掌機冒險</strong><br>掌機感，綠色像素點綴<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pixel.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-pixel">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ink.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/ink-poster.webp" width="350" alt="夜墨漫畫"></a><br><strong>夜墨漫畫</strong><br>深藍墨線和漫畫分格<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ink.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-ink">主題展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/sakura.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/sakura-poster.webp" width="350" alt="櫻色放學"></a><br><strong>櫻色放學</strong><br>櫻粉搭配放學配色<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/sakura.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-sakura">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/rain.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/rain-poster.webp" width="350" alt="雨天｜窗邊慢雨"></a><br><strong>雨天｜窗邊慢雨</strong><br>雨窗的灰藍色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/rain.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-rain">主題展示</a></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pixel.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/pixel-poster.webp" width="350" alt="像素電玩風｜掌機冒險"></a><br><strong>像素電玩風｜掌機冒險</strong><br>掌機感，綠色像素點綴<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pixel.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-pixel">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ink.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/ink-poster.webp" width="350" alt="夜墨漫畫"></a><br><strong>夜墨漫畫</strong><br>深藍墨線和漫畫分格<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ink.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-ink">主題展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/sakura.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/sakura-poster.webp" width="350" alt="櫻色放學"></a><br><strong>櫻色放學</strong><br>櫻粉搭配放學配色<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/sakura.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-sakura">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/rain.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/rain-poster.webp" width="350" alt="雨天｜窗邊慢雨"></a><br><strong>雨天｜窗邊慢雨</strong><br>雨窗的灰藍色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/rain.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-rain">主題展示</a></td></tr></table>
 
 <details>
 <summary><b>看另外 10 套主題</b></summary>
 
-<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/manga.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/manga-poster.webp" width="350" alt="星環宇宙"></a><br><strong>星環宇宙</strong><br>紫色與星環色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/manga.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-manga">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/neon.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/neon-poster.webp" width="350" alt="電子遊戲風｜霓虹連線"></a><br><strong>電子遊戲風｜霓虹連線</strong><br>藍紫霓虹感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/neon.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-neon">主題展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mochi.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/mochi-poster.webp" width="350" alt="可愛風｜莓果麻糬"></a><br><strong>可愛風｜莓果麻糬</strong><br>莓粉和柔和圓潤感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mochi.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-mochi">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/prism.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/prism-poster.webp" width="350" alt="稜鏡玻璃"></a><br><strong>稜鏡玻璃</strong><br>帶色光的玻璃感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/prism.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-prism">主題展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/tea.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/tea-poster.webp" width="350" alt="抹茶和室"></a><br><strong>抹茶和室</strong><br>暖綠、木質和室色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/tea.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-tea">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ticket.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/ticket-poster.webp" width="350" alt="電影院票根"></a><br><strong>電影院票根</strong><br>暖粉，像收藏的小票根<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ticket.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-ticket">主題展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mecha.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/mecha-poster.webp" width="350" alt="電光機甲"></a><br><strong>電光機甲</strong><br>冷藍的機甲感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mecha.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-mecha">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip-poster.webp" width="350" alt="熱血漫畫風"></a><br><strong>熱血漫畫風</strong><br>有俐落分格的漫畫風<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-pageflip">主題展示</a></td></tr>
-<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/arcade.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/arcade-poster.webp" width="350" alt="街機迷宮"></a><br><strong>街機迷宮</strong><br>復古街機色塊<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/arcade.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-arcade">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft-poster.webp" width="350" alt="方塊野境"></a><br><strong>方塊野境</strong><br>像堆疊積木的森林色<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/#theme-blockcraft">主題展示</a></td></tr></table>
+<table><tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/manga.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/manga-poster.webp" width="350" alt="星環宇宙"></a><br><strong>星環宇宙</strong><br>紫色與星環色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/manga.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-manga">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/neon.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/neon-poster.webp" width="350" alt="電子遊戲風｜霓虹連線"></a><br><strong>電子遊戲風｜霓虹連線</strong><br>藍紫霓虹感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/neon.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-neon">主題展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mochi.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/mochi-poster.webp" width="350" alt="可愛風｜莓果麻糬"></a><br><strong>可愛風｜莓果麻糬</strong><br>莓粉和柔和圓潤感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mochi.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-mochi">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/prism.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/prism-poster.webp" width="350" alt="稜鏡玻璃"></a><br><strong>稜鏡玻璃</strong><br>帶色光的玻璃感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/prism.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-prism">主題展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/tea.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/tea-poster.webp" width="350" alt="抹茶和室"></a><br><strong>抹茶和室</strong><br>暖綠、木質和室色調<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/tea.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-tea">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ticket.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/ticket-poster.webp" width="350" alt="電影院票根"></a><br><strong>電影院票根</strong><br>暖粉，像收藏的小票根<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/ticket.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-ticket">主題展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mecha.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/mecha-poster.webp" width="350" alt="電光機甲"></a><br><strong>電光機甲</strong><br>冷藍的機甲感<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/mecha.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-mecha">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip-poster.webp" width="350" alt="熱血漫畫風"></a><br><strong>熱血漫畫風</strong><br>有俐落分格的漫畫風<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/pageflip.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-pageflip">主題展示</a></td></tr>
+<tr><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/arcade.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/arcade-poster.webp" width="350" alt="街機迷宮"></a><br><strong>街機迷宮</strong><br>復古街機色塊<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/arcade.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-arcade">主題展示</a></td><td align="center" valign="top"><a href="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft.webp"><img src="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft-poster.webp" width="350" alt="方塊野境"></a><br><strong>方塊野境</strong><br>像堆疊積木的森林色<br><a href="https://vantoryn-desk.pages.dev/assets/v57-media/blockcraft.webp">播放循環</a> · <a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#theme-blockcraft">主題展示</a></td></tr></table>
 
 </details>
 
-[去官網左右翻看全部主題](https://vantoryn-desk.pages.dev/#themes)
+[去官網左右翻看全部主題](https://vantoryn-desk.pages.dev/?lang=zh-TW#themes)
 
 ## 04 / 不知道從哪開始？問咪咪
 
-<p align="center"><a href="https://vantoryn-desk.pages.dev/#mimi"><img src="https://vantoryn-desk.pages.dev/assets/v17/mimi-loop.gif" width="480" alt="黑貓咪咪變僕人、再變回黑貓的循環動畫"></a></p>
+<p align="center"><a href="https://vantoryn-desk.pages.dev/?lang=zh-TW#mimi"><img src="https://vantoryn-desk.pages.dev/assets/v17/mimi-loop.gif" width="480" alt="黑貓咪咪變僕人、再變回黑貓的循環動畫"></a></p>
 
-在開源版可以問「天氣預報怎麼用？」先看說明，再自己決定要不要打開。一般指令不用模型；已有相容的本機 Ollama 模型時，可用「找工具：……」取得建議，不會替你執行或自動下載模型。[看官網的咪咪展示 →](https://vantoryn-desk.pages.dev/#mimi)
+在開源版可以問「天氣預報怎麼用？」先看說明，再自己決定要不要打開。一般指令不用模型；已有相容的本機 Ollama 模型時，可用「找工具：……」取得建議，不會替你執行或自動下載模型。[看官網的咪咪展示 →](https://vantoryn-desk.pages.dev/?lang=zh-TW#mimi)
 
 ## 05 / 下載、安裝與回饋
 
@@ -289,7 +289,7 @@
 2. **解壓縮**：把 ZIP 裡的全部檔案解壓縮到同一個資料夾，再執行 `VantorynDesk.exe`。不需安裝。
 3. **開始用**：先選兩三個常用工具。日後要增減，從控制中心回到選擇畫面即可。
 
-**想直接使用：** 到 [官網下載 Windows x64 免安裝版](https://vantoryn-desk.pages.dev/#download)，不用編譯。官方 Windows ZIP 內的執行檔未簽章；可先對照官網的 SHA-256 校驗碼。此 ZIP 與從本儲存庫自行建置的版本不同。 [版本與安裝須知](https://vantoryn-desk.pages.dev/#notes)
+**想直接使用：** 到 [官網下載 Windows x64 免安裝版](https://vantoryn-desk.pages.dev/?lang=zh-TW#download)，不用編譯。官方 Windows ZIP 內的執行檔未簽章；可先對照官網的 SHA-256 校驗碼。此 ZIP 與從本儲存庫自行建置的版本不同。 [版本與安裝須知](https://vantoryn-desk.pages.dev/?lang=zh-TW#notes)
 
 ### 開發者：從原始碼建置
 
@@ -309,7 +309,7 @@ go test -mod=vendor ./...
 
 </details>
 
-**想一起改進：** [貢獻指南](CONTRIBUTING.md) · [開 GitHub Issue](https://github.com/DavidV20230/vantoryn-desk-native/issues/new/choose) · [官網直接回饋](https://vantoryn-desk.pages.dev/#feedback) · [Ko-fi 支持開發](https://ko-fi.com/davidv2023)
+**想一起改進：** [貢獻指南](CONTRIBUTING.md) · [開 GitHub Issue](https://github.com/DavidV20230/vantoryn-desk-native/issues/new/choose) · [官網直接回饋](https://vantoryn-desk.pages.dev/?lang=zh-TW#feedback) · [Ko-fi 支持開發](https://ko-fi.com/davidv2023)
 
 
 <details>
