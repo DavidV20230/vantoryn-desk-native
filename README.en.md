@@ -285,11 +285,11 @@ In the source edition, ask Mimi how to use a widget and choose whether to open i
 
 ## 05 / Download, install and get help
 
-1. **Download** the Windows x64 setup file from the official site.
-2. **Install** by choosing a folder and following the installer. The installer can create a desktop icon.
+1. **Download** the portable Windows x64 ZIP from the official site.
+2. **Extract** all files into one folder, then run `VantorynDesk.exe`. No installer is needed.
 3. **Open the app** and start with a couple of widgets. To change your selection later, open Control Center and choose widgets again.
 
-**Use the app:** [Download the Windows x64 installer](https://vantoryn-desk.pages.dev/en/#download). The official v9 installer is unsigned and is a separate distribution from the build produced from this repository. [Download notes](https://vantoryn-desk.pages.dev/en/#notes)
+**Use the app:** [Download the portable Windows x64 ZIP](https://vantoryn-desk.pages.dev/en/#download). The executable in the official ZIP is unsigned. Use the SHA-256 checksum on the download page to verify the ZIP. The portable release is separate from the build produced from this repository. [Download notes](https://vantoryn-desk.pages.dev/en/#notes)
 
 <details>
 <summary><b>Build and test on Windows x64</b></summary>
@@ -314,9 +314,9 @@ The source build uses separate settings. It excludes unverified theme and charac
 <summary><b>Compatibility, updates and data</b></summary>
 
 - **Windows x64:** FPS capture requires compatible games and capture components. For a visible overlay, try a game in windowed or borderless mode.
-- **Updates:** Version notes ship with the official setup. Check the official download page for the current version.
+- **Updates:** Check the official download page for the current version and GitHub Releases for changes.
 - **Data:** News and quotes come from external sources. Custom websites follow the privacy and sign-in rules of the site you add. If you share a screenshot when reporting a bug, check it for personal data first.
-- **Source:** [Third-party notices](THIRD_PARTY.md) cover the open-source distribution. Download notices on the official site cover the separate v9 installer.
+- **Source:** [Third-party notices](THIRD_PARTY.md) cover the open-source distribution. The official download notes cover the separate portable Windows ZIP.
 
 </details>
 
